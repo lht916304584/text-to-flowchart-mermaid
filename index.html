@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Text to Flowchart (Mermaid) — Lightweight Open-Source Demo</title>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;color:#0f172a;line-height:1.6}
+    textarea,pre{width:100%;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border:1px solid #cbd5e1;border-radius:8px;box-sizing:border-box}
+    textarea{height:140px}
+    pre{background:#f8fafc;min-height:140px;white-space:pre-wrap}
+    .cta{display:inline-block;margin-top:14px;background:#2563eb;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <h1>Text to Flowchart (Mermaid Converter)</h1>
+  <p>Convert arrow-notation steps into clean Mermaid flowchart syntax. For the full visual AI editor (drag-and-drop, 5 themes, 4K PNG / SVG / PDF export), visit <a href="https://onlineflowchartmaker.com/?utm_source=github_pages&utm_medium=referral">OnlineFlowchartMaker.com</a>.</p>
+  <textarea id="in">User Signs Up -> Email Verified?
+Email Verified? -> [Yes] Setup Wizard -> Dashboard
+Email Verified? -> [No] Resend Magic Link</textarea>
+  <pre id="out"></pre>
+  <a class="cta" href="https://onlineflowchartmaker.com/?utm_source=github_pages&utm_medium=cta">Open Full Visual AI Flowchart Maker →</a>
+  <script type="module">
+    import { textToMermaid } from './index.js';
+    const inp = document.getElementById('in'), out = document.getElementById('out');
+    const run = () => { out.textContent = textToMermaid(inp.value); };
+    inp.addEventListener('input', run); run();
+  </script>
+</body>
+</html>
