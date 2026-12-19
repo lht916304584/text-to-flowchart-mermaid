@@ -1,0 +1,33 @@
+{
+  "name": "text-to-flowchart-mermaid",
+  "version": "1.0.0",
+  "description": "Zero-dependency plain-text outline and arrow chain to Mermaid flowchart converter.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "TEMPLATES.md"
+  ],
+  "keywords": [
+    "flowchart",
+    "mermaid",
+    "diagram",
+    "text-to-flowchart",
+    "workflow",
+    "markdown"
+  ],
+  "author": "Haiteng Li",
+  "license": "MIT",
+  "homepage": "https://onlineflowchartmaker.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lht916304584/text-to-flowchart-mermaid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lht916304584/text-to-flowchart-mermaid/issues"
+  }
+}
